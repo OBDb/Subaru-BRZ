@@ -1,0 +1,26 @@
+command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    BRZ_TT_FL: 30
+    BRZ_TT_FR: 36
+    BRZ_TT_RL: 33
+    BRZ_TT_RR: 32
+  response: |-
+    7582A10076116494C46
+    7582A21480000000000
+- expected_values:
+    BRZ_TT_FL: 31
+    BRZ_TT_FR: 37
+    BRZ_TT_RL: 33
+    BRZ_TT_RR: 33
+  response: |-
+    7582A10076116494D47
+    7582A21490000000000
+- expected_values:
+    BRZ_TT_FL: 31
+    BRZ_TT_FR: 37
+    BRZ_TT_RL: 34
+    BRZ_TT_RR: 33
+  response: |-
+    7582A100761164A4D47
+    7582A21490000000000

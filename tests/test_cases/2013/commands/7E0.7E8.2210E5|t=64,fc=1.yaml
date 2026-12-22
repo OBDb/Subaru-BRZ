@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2210E5|t=64,fc=1
 test_cases:
 - expected_values:
+    BRZ_ODO: 129170
+  response: 7E8056210E5FC49
+- expected_values:
+    BRZ_ODO: 129172
+  response: 7E8056210E5FC4A
+- expected_values:
+    BRZ_ODO: 129174
+  response: 7E8056210E5FC4B
+- expected_values:
     BRZ_ODO: null
   response: 7E8056210E5FFFF

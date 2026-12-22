@@ -1,0 +1,8 @@
+command_id: 7B0.7B8.2103
+test_cases:
+- expected_values:
+    BRZ_TIRE_FL_SPD: 107.52
+    BRZ_TIRE_FR_SPD: 107.52
+    BRZ_TIRE_RL_SPD: 107.52
+    BRZ_TIRE_RR_SPD: 106.24
+  response: 7B806610354545453

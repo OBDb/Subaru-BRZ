@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210E7|f=-2021
+test_cases:
+- expected_values:
+    BRZ_EOT_V2: 98
+  response: 7E8046210E78A
+- expected_values:
+    BRZ_EOT_V2: 99
+  response: 7E8046210E78B
+- expected_values:
+    BRZ_EOT_V2: 100
+  response: 7E8046210E78C
+- expected_values:
+    BRZ_EOT_V2: 101
+  response: 7E8046210E78D
