@@ -1,6 +1,12 @@
 command_id: 7B0.7B8.2147|f=-2019
 test_cases:
 - expected_values:
+    BRZ_LAT_G: 0
+    BRZ_LNG_G: 0
+    BRZ_STEER_ANGLE: 6
+    BRZ_YAW_RATE: 0
+  response: 7B8076147000080803C
+- expected_values:
     BRZ_LAT_G: 0.06
     BRZ_LNG_G: -0.06
     BRZ_STEER_ANGLE: 3.5

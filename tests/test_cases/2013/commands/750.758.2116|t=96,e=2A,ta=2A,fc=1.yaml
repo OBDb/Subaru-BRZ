@@ -1,6 +1,46 @@
 command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    BRZ_TT_FL: 25
+    BRZ_TT_FR: 31
+    BRZ_TT_RL: 28
+    BRZ_TT_RR: 28
+  response: |-
+    7582A10076116444741
+    7582A21440000000000
+- expected_values:
+    BRZ_TT_FL: 25
+    BRZ_TT_FR: 32
+    BRZ_TT_RL: 28
+    BRZ_TT_RR: 28
+  response: |-
+    7582A10076116444841
+    7582A21440000000000
+- expected_values:
+    BRZ_TT_FL: 26
+    BRZ_TT_FR: 32
+    BRZ_TT_RL: 28
+    BRZ_TT_RR: 27
+  response: |-
+    7582A10076116444842
+    7582A21430000000000
+- expected_values:
+    BRZ_TT_FL: 26
+    BRZ_TT_FR: 32
+    BRZ_TT_RL: 28
+    BRZ_TT_RR: 28
+  response: |-
+    7582A10076116444842
+    7582A21440000000000
+- expected_values:
+    BRZ_TT_FL: 26
+    BRZ_TT_FR: 32
+    BRZ_TT_RL: 29
+    BRZ_TT_RR: 28
+  response: |-
+    7582A10076116454842
+    7582A21440000000000
+- expected_values:
     BRZ_TT_FL: 30
     BRZ_TT_FR: 36
     BRZ_TT_RL: 33

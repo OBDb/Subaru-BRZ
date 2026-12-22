@@ -10,5 +10,17 @@ test_cases:
     BRZ_ODO: 129174
   response: 7E8056210E5FC4B
 - expected_values:
+    BRZ_ODO: 129200
+  response: 7E8056210E5FC58
+- expected_values:
+    BRZ_ODO: 129202
+  response: 7E8056210E5FC59
+- expected_values:
+    BRZ_ODO: 129204
+  response: 7E8056210E5FC5A
+- expected_values:
+    BRZ_ODO: 129206
+  response: 7E8056210E5FC5B
+- expected_values:
     BRZ_ODO: null
   response: 7E8056210E5FFFF
