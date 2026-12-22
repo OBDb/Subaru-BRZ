@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210EC
+test_cases:
+- expected_values:
+    BRZ_EXH_VVT_RETARD_ANG: 0
+  response: 7E8046210EC32
+- expected_values:
+    BRZ_EXH_VVT_RETARD_ANG: 1
+  response: 7E8046210EC33
+- expected_values:
+    BRZ_EXH_VVT_RETARD_ANG: 2
+  response: 7E8046210EC34
+- expected_values:
+    BRZ_EXH_VVT_RETARD_ANG: 23
+  response: 7E8046210EC49
