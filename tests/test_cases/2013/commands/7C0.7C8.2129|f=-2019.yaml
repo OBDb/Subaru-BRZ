@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BRZ_FLI_VOL: 20.5
   response: 7C803612929
+- expected_values:
+    BRZ_FLI_VOL: 45.5
+  response: 7C80361295B

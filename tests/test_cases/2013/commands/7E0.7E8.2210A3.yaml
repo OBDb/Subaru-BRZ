@@ -6,3 +6,27 @@ test_cases:
 - expected_values:
     BRZ_FUEL_INJ_1_WIDTH: 1.536
   response: 7E8046210A306
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 2.56
+  response: 7E8046210A30A
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 2.816
+  response: 7E8046210A30B
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 3.072
+  response: 7E8046210A30C
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 3.584
+  response: 7E8046210A30E
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 3.84
+  response: 7E8046210A30F
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 4.096
+  response: 7E8046210A310
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 5.632
+  response: 7E8046210A316
+- expected_values:
+    BRZ_FUEL_INJ_1_WIDTH: 5.888
+  response: 7E8046210A317

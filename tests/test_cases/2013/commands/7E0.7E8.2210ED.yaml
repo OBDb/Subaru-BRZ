@@ -4,14 +4,5 @@ test_cases:
     BRZ_EXH_VVT_RETARD_ANG_LEFT: 0
   response: 7E8046210ED32
 - expected_values:
-    BRZ_EXH_VVT_RETARD_ANG_LEFT: 1
-  response: 7E8046210ED33
-- expected_values:
-    BRZ_EXH_VVT_RETARD_ANG_LEFT: 2
-  response: 7E8046210ED34
-- expected_values:
-    BRZ_EXH_VVT_RETARD_ANG_LEFT: 3
-  response: 7E8046210ED35
-- expected_values:
-    BRZ_EXH_VVT_RETARD_ANG_LEFT: 37
-  response: 7E8046210ED57
+    BRZ_EXH_VVT_RETARD_ANG_LEFT: 40
+  response: 7E8046210ED5A
