@@ -3,6 +3,14 @@ test_cases:
 - expected_values:
     BRZ_TT_FL: 25
     BRZ_TT_FR: 31
+    BRZ_TT_RL: 27
+    BRZ_TT_RR: 28
+  response: |-
+    7582A10076116434741
+    7582A21440000000000
+- expected_values:
+    BRZ_TT_FL: 25
+    BRZ_TT_FR: 31
     BRZ_TT_RL: 28
     BRZ_TT_RR: 28
   response: |-

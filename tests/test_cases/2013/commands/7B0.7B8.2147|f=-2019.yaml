@@ -7,6 +7,12 @@ test_cases:
     BRZ_YAW_RATE: 0
   response: 7B8076147000080803C
 - expected_values:
+    BRZ_LAT_G: 0
+    BRZ_LNG_G: 0
+    BRZ_STEER_ANGLE: 11.8
+    BRZ_YAW_RATE: 0
+  response: 7B80761470000808076
+- expected_values:
     BRZ_LAT_G: 0.06
     BRZ_LNG_G: -0.06
     BRZ_STEER_ANGLE: 3.5
