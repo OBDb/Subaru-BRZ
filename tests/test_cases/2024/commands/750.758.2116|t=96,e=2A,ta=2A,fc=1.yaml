@@ -1,6 +1,14 @@
 command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    BRZ_TT_FL: 11
+    BRZ_TT_FR: 12
+    BRZ_TT_RL: 12
+    BRZ_TT_RR: 11
+  response: |-
+    7582A10076116343433
+    7582A21330000000000
+- expected_values:
     BRZ_TT_FL: 21
     BRZ_TT_FR: 24
     BRZ_TT_RL: 22
