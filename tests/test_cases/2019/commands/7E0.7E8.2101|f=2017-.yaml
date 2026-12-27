@@ -1,7 +1,7 @@
-command_id: 7E0.7E8.2101
+command_id: 7E0.7E8.2101|f=2017-
 test_cases:
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 63
   response: |-
     7E8102961012E002402
     7E82199175042637624
@@ -10,7 +10,7 @@ test_cases:
     7E82405377A00F401E4
     7E82500F401E5FF0067
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 52
   response: |-
     7E81029610131002101
     7E8215E194F42636D14
@@ -19,7 +19,7 @@ test_cases:
     7E82403378C019000EE
     7E825019000F100FF5C
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 69
   response: |-
     7E81029610132002600
     7E821FD1C5142637F0D
@@ -28,7 +28,7 @@ test_cases:
     7E8240637B501900111
     7E8250190011300FF6D
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 44
   response: |-
     7E81029610134002902
     7E8219E194D42636621
@@ -37,7 +37,7 @@ test_cases:
     7E82402377401000110
     7E82501000111FF0054
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 37
   response: |-
     7E8102961013A002C01
     7E8211B204D42635C0C
@@ -46,7 +46,7 @@ test_cases:
     7E82401373901900246
     7E8250190024800FF4D
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 48
   response: |-
     7E8102961013B002A01
     7E821781D4D42636A12
@@ -55,7 +55,7 @@ test_cases:
     7E82403377E019001BE
     7E825019001C1FF0058
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 69
   response: |-
     7E8102961013E003001
     7E8211B26534263800B
@@ -64,7 +64,7 @@ test_cases:
     7E82407375301900274
     7E8250190027500FF6D
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 43
   response: |-
     7E8102961013F003301
     7E8214E21453F646A0D
@@ -73,7 +73,7 @@ test_cases:
     7E8240B3757019001AA
     7E825019001ADFF0053
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 50
   response: |-
     7E81029610143003501
     7E8214024463F64700B
@@ -82,7 +82,7 @@ test_cases:
     7E8240C376E019001A9
     7E825019001ABFF005A
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 23
   response: |-
     7E81029610155004001
     7E821E427433F644E0F
@@ -91,7 +91,7 @@ test_cases:
     7E8240837D601900233
     7E8250190023200FF3F
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 35
   response: |-
     7E81029610159004804
     7E821942C443F646021
@@ -100,7 +100,7 @@ test_cases:
     7E8240A380B02050208
     7E8250205020BA45B4B
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 20
   response: |-
     7E8102961015A004402
     7E8212428423F644810
@@ -109,7 +109,7 @@ test_cases:
     7E82408378A019001EE
     7E825019001EC00FF3C
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 55
   response: |-
     7E81029610162004502
     7E8216A244E42637111
@@ -118,7 +118,7 @@ test_cases:
     7E82404374B019004C9
     7E825019004CD00FF5F
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 40
   response: |-
     7E81029610167005906
     7E8213636443F646624
@@ -127,7 +127,7 @@ test_cases:
     7E8240A37C702940293
     7E82502940293A45B50
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 47
   response: |-
     7E81029610178005404
     7E8212C37453F646D1A
@@ -136,7 +136,7 @@ test_cases:
     7E8240B379F02720273
     7E825027202709F6057
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 33
   response: |-
     7E810296101A4007F08
     7E821574A4C42635422
@@ -145,7 +145,7 @@ test_cases:
     7E8240137CF03F10427
     7E82503F1042D916E49
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 30
   response: |-
     7E810296101A6007B08
     7E8212345443F645A21
@@ -154,7 +154,7 @@ test_cases:
     7E82409379F0389038B
     7E8250389038C926D46
 - expected_values:
-    BRZ_EOT: 0
+    BRZ_EOT_V3: 38
   response: |-
     7E810296101CB00A50B
     7E82155554D42635E23
