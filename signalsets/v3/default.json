@@ -155,7 +155,7 @@
   "signals": [
     {"id": "BRZ_ROUGHNESS_MONITOR_1", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Roughness monitor #1"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "110C"}, "freq": 1, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "110C"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BRZ_ROUGHNESS_MONITOR_2", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Roughness monitor #2"}
   ]},
