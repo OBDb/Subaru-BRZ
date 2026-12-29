@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     BRZ_ACC_POS: 10.98039
   response: 7AA046210A61C
+- expected_values:
+    BRZ_ACC_POS: 11.37255
+  response: 7AA046210A61D
+- expected_values:
+    BRZ_ACC_POS: 21.17647
+  response: 7AA046210A636
+- expected_values:
+    BRZ_ACC_POS: 25.4902
+  response: 7AA046210A641

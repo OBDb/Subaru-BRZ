@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     BRZ_STEER_ANGLE_7B0: 2
   response: 7B8056210290002
+- expected_values:
+    BRZ_STEER_ANGLE_7B0: 4
+  response: 7B8056210290004
+- expected_values:
+    BRZ_STEER_ANGLE_7B0: -21
+  response: 7B805621029FFEB
+- expected_values:
+    BRZ_STEER_ANGLE_7B0: -1
+  response: 7B805621029FFFF
