@@ -4,8 +4,8 @@ test_cases:
     BRZ_BAT_TERMINAL_VOLTAGE: 13.927
   response: 7AA056213213667
 - expected_values:
-    BRZ_BAT_TERMINAL_VOLTAGE: 14.329
-  response: 7AA0562132137F9
+    BRZ_BAT_TERMINAL_VOLTAGE: 14.334
+  response: 7AA0562132137FE
 - expected_values:
     BRZ_BAT_TERMINAL_VOLTAGE: 14.336
   response: 7AA056213213800

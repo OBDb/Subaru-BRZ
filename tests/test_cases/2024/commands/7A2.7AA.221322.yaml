@@ -4,6 +4,9 @@ test_cases:
     BRZ_BAT_CHARGE_DISCHARGE_CURRENT: 2.039
   response: 7AA07621322001E8C77
 - expected_values:
+    BRZ_BAT_CHARGE_DISCHARGE_CURRENT: 2.903
+  response: 7AA07621322001E8FD7
+- expected_values:
     BRZ_BAT_CHARGE_DISCHARGE_CURRENT: 3.59
   response: 7AA07621322001E9286
 - expected_values:

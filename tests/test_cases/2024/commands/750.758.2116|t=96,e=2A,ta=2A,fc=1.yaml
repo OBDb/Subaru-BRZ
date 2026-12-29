@@ -9,12 +9,36 @@ test_cases:
     7582A10076116343433
     7582A21330000000000
 - expected_values:
+    BRZ_TT_FL: 15
+    BRZ_TT_FR: 15
+    BRZ_TT_RL: 15
+    BRZ_TT_RR: 15
+  response: |-
+    7582A10076116373737
+    7582A21370000000000
+- expected_values:
     BRZ_TT_FL: 16
     BRZ_TT_RL: 16
     BRZ_TT_RR: 16
   response: |-
     7582A10076116380038
     7582A21380000000000
+- expected_values:
+    BRZ_TT_FL: 15
+    BRZ_TT_FR: 15
+    BRZ_TT_RL: 16
+    BRZ_TT_RR: 15
+  response: |-
+    7582A10076116383737
+    7582A21370000000000
+- expected_values:
+    BRZ_TT_FL: 16
+    BRZ_TT_FR: 16
+    BRZ_TT_RL: 16
+    BRZ_TT_RR: 15
+  response: |-
+    7582A10076116383838
+    7582A21370000000000
 - expected_values:
     BRZ_TT_FL: 16
     BRZ_TT_FR: 16
